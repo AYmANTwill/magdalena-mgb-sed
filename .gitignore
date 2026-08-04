@@ -36,3 +36,7 @@ Thumbs.db
 cds_keys.txt
 .cdsapirc
 
+
+# regenerable presentation artifacts
+figures/deck/
+*.pptx
