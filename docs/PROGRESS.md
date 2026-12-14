@@ -45,7 +45,7 @@ interactive version is `progress_map.html` (open in a browser).
 **Current situation (2026-08-10).** Phase A ✅ and Phase B ✅ are complete; hydrology is
 **frozen at H2E** (F 0.25931) at the input's r≈0.57 ceiling — by decision, not failure.
 **Phase C (sediment) is ACTIVE**; the next executable step is **C0** (freeze + report H2E,
-goes to a session). The docs/31 plan was adversarially reviewed (2026-08-10) and
+goes to a dedicated working session). The docs/31 plan was adversarially reviewed (2026-08-10) and
 its nine findings (F1–F9) were just corrected in place. Yields (t/km²/yr) remain 🚫 embargoed.
 
 ---
@@ -229,7 +229,7 @@ its nine findings (F1–F9) were just corrected in place. Yields (t/km²/yr) rem
 
 ## Decisions & discoveries log
 
-- **2026-08-10** — C1 **pre-registration frozen** (docs/32): coverage N-rule, calendar-regular selectivity null, value-screen nulls, rating-era + rubric — written before any C1 compute so thresholds aren't tuned to the answer. Execution →.
+- **2026-08-10** — C1 **pre-registration frozen** (docs/32): coverage N-rule, calendar-regular selectivity null, value-screen nulls, rating-era + rubric — written before any C1 compute so thresholds aren't tuned to the answer. Execution in a dedicated session.
 - **2026-08-10** — 📌 **C1.0 decided: Phase C runs on the 28-station mapped subset** (24 calibration-safe); the 46-unmapped coordinate fetch moved to background **B5**. C1 no longer waits on it (docs/31 C1.0, docs/30 §5.4).
 - **2026-08-10** — docs/31 adversarially reviewed; F1–F9 corrected. SSC network stated honestly (**28 mapped, not 79**); C1.0 coordinate-fetch added; C1.2 null fixed (calendar-regular); B1 refit re-spec'd; register #1 resolved.
 - **2026-08-10** — 📌 ENSO pairing **kept 2011 vs 2015-16** (forcing bound to 2008–2018; alt pairing un-runnable) — recorded in docs/30 §1.

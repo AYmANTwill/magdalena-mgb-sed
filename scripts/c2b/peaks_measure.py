@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 NPZ = 'data/processed/sim_calibrated_v2/q_gauge_H2E.npz'
-OUT = 'C:/Users/KNADE~1.MSI/AppData/Local/Temp/c--dev-magdalena-mgb-sed/3d81998f-30ab-4e88-ba3e-09f1f28fae62/scratchpad'
+OUT = 'data/scratch/c2b_peaks'
 
 MIN_SEG = 180          # docs/33 s2.1
 MAX_GAP = 3            # docs/33 s2.1

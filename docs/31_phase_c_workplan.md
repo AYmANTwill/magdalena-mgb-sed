@@ -48,7 +48,7 @@ able to open its stage section and start working without reading the conversatio
 
 Conventions used below: every subtask has an ID (`C1.2`), **In** (files it consumes),
 **Out** (files it must produce), and **Gate** (the measurable condition that closes it).
-"Session" ≈ one focused /working session. All commits `<area>: <summary>`, pushed
+"Session" ≈ one focused working session. All commits `<area>: <summary>`, pushed
 to `origin main`. One session on this repo at a time.
 
 ---
